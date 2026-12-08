@@ -46,8 +46,6 @@ npm run build
 npm run start
 ```
 
-Untuk deploy ke Vercel, cukup import repo ini dan langsung deploy tanpa perlu menambahkan environment variable.
-
 ## Catatan
 
 Semua berita, tautan sumber (`berita-demo.example.id`), log penarikan, dan akun di dalam proyek ini adalah data dummy untuk keperluan demo.
